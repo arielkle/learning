@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>תפיסת הלמידה המתחדשת</title>
+‎    <!-- טעינת Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+‎    <!-- טעינת פונטים -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Assistant:wght@400;500;600;700&display=swap" rel="stylesheet">
+‎    <!-- קישור לקובץ CSS חיצוני -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+‎    <!-- סרגל ניווט עליון -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 flex items-center">
+                    <h1 class="text-xl font-bold text-blue-600">תפיסת הלמידה המתחדשת</h1>
+                </div>
+                <div class="hidden sm:block sm:ml-6">
+                    <div class="flex space-x-reverse space-x-4">
+                        <a href="#home" class="text-gray-600 hover:text-blue-500 px-3 py-2 rounded-md text-sm font-medium">ראשי</a>
+                        <a href="#concept" class="text-gray-600 hover:text-blue-500 px-3 py-2 rounded-md text-sm font-medium">ליבת התפיסה</a>
+                        <a href="#skills" class="text-gray-600 hover:text-blue-500 px-3 py-2 rounded-md text-sm font-medium">מיומנויות</a>
+                        <a href="#principles" class="text-gray-600 hover:text-blue-500 px-3 py-2 rounded-md text-sm font-medium">עקרונות</a>
+                        <a href="#values" class="text-gray-600 hover:text-blue-500 px-3 py-2 rounded-md text-sm font-medium">ערכים</a>
+                    </div>
+                </div>
+‎                 <!-- כפתור המבורגר למובייל -->
+                 <div class="sm:hidden">
+                    <button id="mobile-menu-button" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500" aria-controls="mobile-menu" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                        </svg>
+                        <svg class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+‎        <!-- תפריט מובייל, נסתר כברירת מחדל -->
+        <div class="sm:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="nav-link text-gray-600 hover:bg-gray-50 hover:text-blue-500 block px-3 py-2 rounded-md text-base font-medium">ראשי</a>
+                <a href="#concept" class="nav-link text-gray-600 hover:bg-gray-50 hover:text-blue-500 block px-3 py-2 rounded-md text-base font-medium">ליבת התפיסה</a>
+                <a href="#skills" class="nav-link text-gray-600 hover:bg-gray-50 hover:text-blue-500 block px-3 py-2 rounded-md text-base font-medium">מיומנויות</a>
+                <a href="#principles" class="nav-link text-gray-600 hover:bg-gray-50 hover:text-blue-500 block px-3 py-2 rounded-md text-base font-medium">עקרונות</a>
+                <a href="#values" class="nav-link text-gray-600 hover:bg-gray-50 hover:text-blue-500 block px-3 py-2 rounded-md text-base font-medium">ערכים</a>
+            </div>
+        </div>
+    </nav>
+
+‎    <!-- אזור פתיחה (Hero) -->
+    <header id="home" class="bg-blue-600 text-white pt-24 pb-32">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">תפיסת הלמידה המתחדשת</h1>
+            <p class="text-2xl md:text-3xl text-blue-100 mb-8">מערכת החינוך | תשפ"א-תשצ"א 2021-2031</p>
+            <p class="max-w-3xl mx-auto text-lg md:text-xl text-blue-200">
+‎                עדכון והגדרה של מטרות הלמידה במערכת החינוך, כדי להכין את הלומדים להתמודדות מוצלחת עם אתגרי ההווה והעתיד, ולבנות אצלם את הכלים להמשך למידה לאורך כל חייהם.
+            </p>
+        </div>
+    </header>
+
+‎    <!-- אזור ליבת התפיסה (ידע, מיומנויות, ערכים) -->
+    <section id="concept" class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-gray-900">ליבת התפיסה: ידע, מיומנויות וערכים</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                
+‎                <!-- כרטיס ידע -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center bg-blue-100 text-blue-600 w-16 h-16 rounded-full mb-6 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                           
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.523 5.754 18 7.5 18s3.332.523 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.523 18.246 18 16.5 18c-1.746 0-3.332.523-4.5 1.253" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-center mb-4 text-blue-700">ידע - להבין</h3>
+                    <p class="text-lg text-gray-700 text-center">
+‎                        הלומד ירכוש ידע מבוסס בתחומי הדעת, המעוגן באמצעות הבנה של 'רעיונות גדולים' הקושרים בין פריטי ידע בתוך תחומי דעת וביניהם.
+                    </p>
+                </div>
+
+‎                <!-- כרטיס מיומנויות -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center bg-green-100 text-green-600 w-16 h-16 rounded-full mb-6 mx-auto">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                           
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17.25v2.25M6 17.25v2.25M6 15V5.25A2.25 2.25 0 0 1 8.25 3h7.5A2.25 2.25 0 0 1 18 5.25V15M6 15h12M6 15a2.25 2.25 0 0 0-2.25 2.25v2.25a2.25 2.25 0 0 0 2.25 2.25h12A2.25 2.25 0 0 0 20.25 19.5V17.25A2.25 2.25 0 0 0 18 15M12 9v2.25m-2.25-2.25a2.25 2.25 0 0 1 4.5 0" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-center mb-4 text-green-700">מיומנויות - לפעול</h3>
+                    <p class="text-lg text-gray-700 text-center">
+‎                        הלומד יהיה מסוגל לפעול תוך שימוש בידע בהקשרים משתנים, בהתבסס על ארבעה סוגי מיומנויות: קוגניטיביות, רגשיות, חברתיות וגופניות.
+                    </p>
+                </div>
+
+‎                <!-- כרטיס ערכים -->
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center bg-orange-100 text-orange-600 w-16 h-16 rounded-full mb-6 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                           
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-center mb-4 text-orange-700">ערכים - להתחייב</h3>
+                    <p class="text-lg text-gray-700 text-center">
+‎                        הלומד יראה עצמו מחויב לסולם ערכים ברוח חוק החינוך הממלכתי, ויפעל מתוך השקפת עולם מוסרית המנחה את חייו ופעולותיו.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+‎    <!-- אזור מיומנויות עם טאבים -->
+    <section id="skills" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900">13 מיומנויות הלומד</h2>
+
+‎            <!-- כפתורי הטאבים -->
+            <div class="mb-8 border-b border-gray-300">
+                <nav class="-mb-px flex space-x-reverse space-x-4 sm:space-x-6 lg:space-x-8" aria-label="Tabs">
+                    <button class="tab-button active whitespace-nowrap py-4 px-1 border-b-2 border-blue-500 text-blue-600 text-sm sm:text-base font-semibold" data-target="cognitive-skills">
+‎                        מיומנויות קוגניטיביות
+                    </button>
+                    <button class="tab-button whitespace-nowrap py-4 px-1 border-b-2 border-transparent text-gray-500 hover:text-orange-600 hover:border-orange-300 text-sm sm:text-base font-medium" data-target="emotional-skills">
+‎                        מיומנויות רגשיות
+                    </button>
+                    <button class="tab-button whitespace-nowrap py-4 px-1 border-b-2 border-transparent text-gray-500 hover:text-green-600 hover:border-green-300 text-sm sm:text-base font-medium" data-target="social-skills">
+‎                        מיומנויות חברתיות
+                    </button>
+                    <button class="tab-button whitespace-nowrap py-4 px-1 border-b-2 border-transparent text-gray-500 hover:text-purple-600 hover:border-purple-300 text-sm sm:text-base font-medium" data-target="physical-skills">
+‎                        מיומנויות גופניות
+                    </button>
+                </nav>
+            </div>
+
+‎            <!-- תוכן הטאבים -->
+            <div>
+‎                 <!-- טאב קוגניטיבי - מיכל ריק לתוכן שיוזרק על ידי JS -->
+                 <div id="cognitive-skills" class="tab-content active space-y-4">
+                     <!-- Skill blocks will be inserted here by script.js -->
+                 </div>
+
+‎                 <!-- טאב רגשי - מיכל ריק -->
+                 <div id="emotional-skills" class="tab-content space-y-4">
+                     <!-- Skill blocks will be inserted here by script.js -->
+                 </div>
+
+‎                 <!-- טאב חברתי - מיכל ריק -->
+                 <div id="social-skills" class="tab-content space-y-4">
+                     <!-- Skill blocks will be inserted here by script.js -->
+                 </div>
+
+‎                 <!-- טאב גופני - מיכל ריק -->
+                 <div id="physical-skills" class="tab-content space-y-4">
+                      <!-- Skill blocks will be inserted here by script.js -->
+                 </div>
+            </div>
+        </div>
+    </section>
+
+‎    <!-- אזור עקרונות מקדמי למידה -->
+    <section id="principles" class="py-20 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-gray-900">שבעה עקרונות מקדמי למידה</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+‎                <!-- עקרון 1: מוטיבציה -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-3 text-blue-800">1. מוטיבציה</h3>
+                    <p class="text-gray-700">מצב מנטלי הקשור להנעה הראשונית ללמידה ולהתמדה בה. נוצרת כשיש תחושת שייכות, יכולת ומסוגלות, וכשהלמידה נתפסת כבעלת ערך.</p>
+                </div>
+
+‎                <!-- עקרון 2: מודעות והכוונה עצמית -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-3 text-blue-800">2. מודעות והכוונה עצמית</h3>
+                    <p class="text-gray-700">לומד המווסת ומנהל בעצמו את תהליך הלמידה, מציב יעדים ומבצע בקרה עצמית. ניתן לשכלול בתהליך פדגוגי.</p>
+                </div>
+
+‎                <!-- עקרון 3: ידע והתנסות קודמים -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-3 text-blue-800">3. ידע והתנסות קודמים</h3>
+                    <p class="text-gray-700">למידה היא תהליך הבניה מחודשת של ידע חדש בהתבסס על ידע והתנסות קודמים. תהליך הלמידה צריך להיות מותאם לכך.</p>
+                </div>
+
+‎                <!-- עקרון 4: ביצוע הבנה -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-3 text-blue-800">4. ביצוע הבנה</h3>
+                    <p class="text-gray-700">תהליך פנימי המתבטא ביכולת להשתמש בידע בהקשר רחב. יש לכלול בלמידה רכיב של ביצוע המדגים את ההבנה ומסייע להשגתה.</p>
+                </div>
+
+‎                <!-- עקרון 5: הקשר מציאותי (קונטקסט) -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-3 text-blue-800">5. הקשר מציאותי (קונטקסט)</h3>
+                    <p class="text-gray-700">הידע, המיומנויות והערכים באים לידי ביטוי מחוץ להקשר הכיתתי. למידה בתוך ההקשר המציאותי מעמיקה את הלמידה.</p>
+                </div>
+
+‎                <!-- עקרון 6: דיאלוג ומשוב -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-3 text-blue-800">6. דיאלוג ומשוב</h3>
+                    <p class="text-gray-700">דיאלוג בין הלומד לשותפיו (מורה, עמיתים, משפחה). תומך במוטיבציה, מפתח מודעות עצמית ומקדם הבנה.</p>
+                </div>
+                
+‎                <!-- עקרון 7: סביבות תומכות למידה -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md md:col-span-2 lg:col-span-1">
+                    <h3 class="text-xl font-bold mb-3 text-blue-800">7. סביבות תומכות למידה</h3>
+                    <p class="text-gray-700">סביבות למידה בטוחות, מוגנות, המאפשרות קשר ותקשורת ומעודדות צמיחה (טכנולוגית, היברידית, בשטח טבעי או בנוי).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+‎    <!-- אזור ערכי הליבה -->
+    <section id="values" class="py-20 bg-blue-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-gray-900">חמשת ערכי הליבה</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                
+                <div class="text-center p-6 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-center bg-orange-100 text-orange-600 w-12 h-12 rounded-full mb-4 mx-auto">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.523 5.754 18 7.5 18s3.332.523 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.523 18.246 18 16.5 18c-1.746 0-3.332.523-4.5 1.253" /></svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-orange-800">אהבת הדעת וחדוות הלמידה</h3>
+                </div>
+
+                <div class="text-center p-6 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-center bg-orange-100 text-orange-600 w-12 h-12 rounded-full mb-4 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1.113a4 4 0 01.879-2.828L7.05 13.03a4 4 0 015.898-.48l.001.001l.001.001a4 4 0 015.898.48l3.172 4.03A4 4 0 0121 19.887V21H15z" /></svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-orange-800">כבוד האדם והמשפחה</h3>
+                </div>
+
+                <div class="text-center p-6 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-center bg-orange-100 text-orange-600 w-12 h-12 rounded-full mb-4 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-2.288M4 20h5v-2a3 3 0 015.356-2.288M12 21a4 4 0 100-8 4 4 0 000 8zM3 4a2 2 0 114 0 2 2 0 01-4 0zM17 4a2 2 0 114 0 2 2 0 01-4 0z" /></svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-orange-800">צדק חברתי וערבות הדדית</h3>
+                </div>
+
+                <div class="text-center p-6 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-center bg-orange-100 text-orange-600 w-12 h-12 rounded-full mb-4 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-orange-800">כיבוד ערכי המורשת והתרבות</h3>
+                </div>
+
+                <div class="text-center p-6 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <div class="flex items-center justify-center bg-orange-100 text-orange-600 w-12 h-12 rounded-full mb-4 mx-auto">
+                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                           <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A11.978 11.978 0 0 1 12 13.5c-2.998 0-5.74-1.1-7.843-2.918m0 0A8.959 8.959 0 0 0 3 12c0-.778.099-1.533.284-2.253m18.232 0c-.377.63-.805 1.226-1.284 1.795M3.284 9.75c.479-.57.907-1.166 1.284-1.795m13.148 0A9.006 9.006 0 0 0 12 7.5c-2.998 0-5.74 1.1-7.843 2.918" />
+                         </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-orange-800">מחויבות לערכי מדינת ישראל</h3>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+‎    <!-- פוטר -->
+    <footer class="bg-gray-800 text-gray-300 py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 | נוצר בהשראת מסמך "תפיסת הלמידה" של משרד החינוך</p>
+        </div>
+    </footer>
+
+‎    <!-- קישור לקובץ JavaScript חיצוני -->
+    <script src="script.js" defer></script>
+
+</body>
+</html>
+
+

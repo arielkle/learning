@@ -1,0 +1,43 @@
+‎/* הגדרת פונט ברירת מחדל וגלילה חלקה */
+body {
+    font-family: 'Assistant', 'Inter', sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+‎/* התאמה אישית קטנה לכותרות */
+h1, h2, h3, h4 { /* Added h4 for skill titles */
+    font-family: 'Assistant', 'Inter', sans-serif;
+    font-weight: 700;
+}
+‎/* הסתרת תוכן טאבים כברירת מחדל */
+.tab-content {
+    display: none;
+}
+.tab-content.active {
+    display: block;
+}
+‎/* עיצוב כפתור טאב פעיל */
+.tab-button.active {
+     border-bottom-width: 2px;
+     font-weight: 600; /* semibold */
+}
+/* Style for skill blocks within tabs */
+.skill-block {
+    background-color: white;
+    padding: 1rem; /* p-4 */
+    border-radius: 0.5rem; /* rounded-lg */
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); /* shadow-sm */
+    border: 1px solid #e5e7eb; /* border-gray-200 */
+}
+.skill-title {
+    margin-bottom: 0.5rem; /* mb-2 */
+    font-size: 1.125rem; /* text-lg */
+}
+.skill-description {
+    color: #4b5563; /* text-gray-600 */
+    font-size: 0.875rem; /* text-sm */
+}
+
+/* Add any other custom styles if needed */
+
